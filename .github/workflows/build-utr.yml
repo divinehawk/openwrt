@@ -24,10 +24,10 @@ jobs:
           curl -fsSL -o $src/board-ubnt_utr.qca4019 \
             $qcaw/81c3dc1115d24cb8276dfedb1c53cfe1f3a0cc23/board-ubnt_utr.qca4019
           curl -fsSL -o $src/board-ubnt_utr-lr.qca4019 \
-            $qcaw/b85addb44d92433812fc061a093e415dd1ca24b5/board-ubnt_utr-lr.qca4019
+            $qcaw/56e74a2c40f77e6bcfa931daf60b4abc481c5748/board-ubnt_utr-lr.qca4019
           sha256sum -c - <<EOF
           26177642ced9a463d41f13daadf8d0c08e68bd2aee33f18e31d53ce445be379c  $src/board-ubnt_utr.qca4019
-          b3f7b494fd52792728487c118bd9473d59864e5d08e3cc40d57759766723e789  $src/board-ubnt_utr-lr.qca4019
+          1ca594c3c775db2106fdb0b03aad2568fe6d19f17621e427a4f8730c7f6a3027  $src/board-ubnt_utr-lr.qca4019
           EOF
 
       - name: Free disk space
